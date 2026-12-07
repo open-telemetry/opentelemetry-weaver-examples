@@ -22,7 +22,7 @@ jobs:
         uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
 
       - name: Setup Weaver
-        uses: open-telemetry/weaver/.github/actions/setup-weaver@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/setup-weaver@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
 
       - name: Build
         run: make -C basic build
@@ -39,7 +39,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Weaver
-        uses: open-telemetry/weaver/.github/actions/setup-weaver@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/setup-weaver@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
 
       - name: Check model
         run: make -C basic check-model
@@ -53,7 +53,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Weaver
-        uses: open-telemetry/weaver/.github/actions/setup-weaver@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/setup-weaver@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
 
       - name: Check generated code
         run: make -C basic check-generated
@@ -67,7 +67,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Weaver
-        uses: open-telemetry/weaver/.github/actions/setup-weaver@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/setup-weaver@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
 
       - name: Check generated docs
         run: make -C basic check-generated-docs
@@ -81,7 +81,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Weaver
-        uses: open-telemetry/weaver/.github/actions/setup-weaver@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/setup-weaver@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
 
       - name: Check model
         run: make -C custom_advisor check-model

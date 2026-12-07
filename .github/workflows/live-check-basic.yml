@@ -24,14 +24,14 @@ jobs:
         uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
 
       - name: Setup Weaver
-        uses: open-telemetry/weaver/.github/actions/setup-weaver@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/setup-weaver@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
 
       - name: Build basic example
         run: make -C basic build
 
       - name: Start live-check
         id: live-check
-        uses: open-telemetry/weaver/.github/actions/weaver-live-check-start@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/weaver-live-check-start@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
         with:
           registry: ./basic/model
 
@@ -43,7 +43,7 @@ jobs:
       - name: Stop live-check
         id: live-check-stop
         if: always()
-        uses: open-telemetry/weaver/.github/actions/weaver-live-check-stop@51a5bf95bdbb2e20fb6e16638e6bbe7dde911e93 # v0.28.0
+        uses: open-telemetry/weaver/.github/actions/weaver-live-check-stop@b53b64a67a6e6f452046471ccfc117d8f6db416b # v0.29.0
         with:
           fail-on: violation
 
